@@ -1,0 +1,23 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "python-ed-fcad-uner"
+version = "0.1.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/5a/27/27b93d2f6f6fcff6f5a550701c6c626379886d3c6519aadaf36bd46f6a38/python_ed_fcad_uner-0.1.2.tar.gz", hash = "sha256:f13826577698e2a0d9dc6f83191c051417ea4183adbb8f55ec953cfdbf81ea97", size = 31195, upload-time = "2026-04-26T14:24:51.838Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7c/a5/bf08f8fbe0590d0e618c54d4a6ab5a97ed93343a1e5aa89fbdc2ed445e5c/python_ed_fcad_uner-0.1.2-py3-none-any.whl", hash = "sha256:97bea4be195a03193ff49473c7ed0c07a1e70500693f5eecb43bf826e10b7c4c", size = 45298, upload-time = "2026-04-26T14:24:52.935Z" },
+]
+
+[[package]]
+name = "tp2-estudiantes"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "python-ed-fcad-uner" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "python-ed-fcad-uner", specifier = ">=0.1.2" }]
